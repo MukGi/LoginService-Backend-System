@@ -10,3 +10,11 @@
 <li>Enter your MongoDB information into your ".env" file</li>
 <li>Run npm start</li>
 </ol>
+
+<h3>Tech Stack</h3>
+<ol>
+<li>NodeJS</li>
+<li>ExpressJS</li>
+<li>MongoDB</li>
+<li>Vanilla JS</li>
+</ol>
